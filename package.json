@@ -1,0 +1,14 @@
+{
+  "name": "gds-edu-trainer",
+  "version": "1.0.0",
+  "description": "Simulador educativo de sistema GDS estilo Amadeus (vanilla JS, sin backend).",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node tests/run.js",
+    "serve": "npx --yes serve -l 8080 .",
+    "start": "python -m http.server 8080"
+  },
+  "keywords": ["gds", "amadeus", "simulador", "aeronautico", "educativo", "terminal"],
+  "license": "MIT"
+}

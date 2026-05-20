@@ -1,0 +1,88 @@
+/* styles/terminal.css
+   Estilo del widget de terminal: salida con scroll, línea de entrada con
+   prompt, cursor parpadeante y variantes de color por tipo de línea. */
+
+.terminal-wrap {
+  margin-top: 6px;
+}
+
+.terminal {
+  background: #02060a;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: inset 0 0 60px rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
+  height: 62vh;
+  overflow: hidden;
+}
+.terminal-sm .terminal {
+  height: 320px;
+}
+
+.terminal-output {
+  flex: 1;
+  overflow-y: auto;
+  padding: 14px 16px;
+  white-space: pre;
+  font-size: 13.5px;
+  color: var(--term);
+  text-shadow: 0 0 2px rgba(57, 255, 138, 0.25);
+}
+
+.term-block {
+  margin-bottom: 2px;
+}
+.term-line {
+  min-height: 1.35em;
+}
+
+/* Tipos de línea */
+.term-echo .term-line {
+  color: #9fb6c2;
+}
+.term-error .term-line {
+  color: var(--danger);
+  text-shadow: none;
+}
+.term-system .term-line {
+  color: var(--muted);
+  text-shadow: none;
+}
+.term-loading {
+  color: var(--warn);
+}
+
+/* Línea de entrada */
+.terminal-input-row {
+  display: flex;
+  align-items: center;
+  border-top: 1px solid var(--border);
+  padding: 8px 16px;
+  background: #03080c;
+}
+.terminal-prompt {
+  color: var(--accent);
+  margin-right: 8px;
+  user-select: none;
+}
+.terminal-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--term);
+  font-family: var(--mono);
+  font-size: 13.5px;
+  text-transform: uppercase;
+  caret-color: var(--accent);
+}
+
+/* Scrollbar discreto */
+.terminal-output::-webkit-scrollbar {
+  width: 8px;
+}
+.terminal-output::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}

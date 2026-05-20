@@ -1,0 +1,13 @@
+# Configuración local del editor / harness (no forma parte de la app)
+.claude/
+
+# Dependencias (el proyecto no usa ninguna, pero por las dudas)
+node_modules/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
